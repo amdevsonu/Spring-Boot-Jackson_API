@@ -1,0 +1,10 @@
+{
+	"name": "Sonu",
+	"from": "BBSR",
+	"to": "HYD",
+	"gender": "Male",
+	"addr": {
+		"state": "Odisha",
+		"city": "KDP"
+	}
+}
